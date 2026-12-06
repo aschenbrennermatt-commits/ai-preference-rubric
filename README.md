@@ -1,7 +1,7 @@
 # Preference Rubric: AI Answers to Strength-Training and Concussion-Recovery Questions
 
 **Author:** Mathew Aschenbrenner · November 2026
-**Background:** MS in Data Science; Bachelor of Human Kinetics (clinical exercise physiology); 3.5 years in a rehabilitation clinic, including tracking pain scores and recovery for 80+ concussion patients; minor baseball coach.
+**Background:** MS in Data Science; Bachelor of Human Kinetics (clinical exercise physiology); nearly four years in a rehabilitation clinic, including tracking pain scores and recovery for 80+ concussion patients; minor baseball coach.
 
 > This is a rubric for judging AI-written answers. It is not medical advice.
 
